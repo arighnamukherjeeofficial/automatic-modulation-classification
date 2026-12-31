@@ -1,0 +1,13 @@
+# Versions on which the analysis, figures and tests were last run.
+# The networks were trained on Google Colab with its preinstalled PyTorch (CUDA, T4 GPU).
+numpy>=2.0,<3
+pandas>=2.2
+scipy>=1.13
+scikit-learn>=1.5
+matplotlib>=3.9
+torch>=2.3
+pytest>=8          # tests only
+h5py>=3.10         # only for RadioML 2018.01A
+
+# Tested together: numpy 2.5.3, pandas 3.0.5, scipy 1.18.1, scikit-learn 1.9.1,
+# matplotlib 3.11.2, torch 2.16.0, pytest 9.1.1, h5py 3.16.0

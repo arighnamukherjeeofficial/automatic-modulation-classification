@@ -1,0 +1,42 @@
+{
+  "Cumulants+GBT": {
+    "val_acc": 0.5284545454545454,
+    "train_time_s": 42.69592094421387,
+    "n_features": 18,
+    "test_acc": 0.5295681818181818,
+    "input": "iqap",
+    "note": "retrained on CPU after correcting the sixth-order cumulants"
+  },
+  "ResNet1d": {
+    "val_acc": 0.5808863636363636,
+    "epochs_run": 39,
+    "train_time_s": 205.6516625881195,
+    "n_params": 121099,
+    "test_acc": 0.5801363636363637,
+    "input": "iqap"
+  },
+  "CNN-LSTM": {
+    "val_acc": 0.6099318181818182,
+    "epochs_run": 69,
+    "train_time_s": 164.56770873069763,
+    "n_params": 89931,
+    "test_acc": 0.6092272727272727,
+    "input": "iqap"
+  },
+  "MCLDNN": {
+    "val_acc": 0.616,
+    "epochs_run": 44,
+    "train_time_s": 354.6699450016022,
+    "n_params": 406199,
+    "test_acc": 0.6142045454545455,
+    "input": "iqap"
+  },
+  "VT-CNN2-full": {
+    "val_acc": 0.09090909090909091,
+    "epochs_run": 11,
+    "train_time_s": 116.86095786094666,
+    "n_params": 8237147,
+    "test_acc": 0.09090909090909091,
+    "input": "iqap"
+  }
+}

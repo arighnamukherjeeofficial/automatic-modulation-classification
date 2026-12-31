@@ -1,0 +1,17 @@
+# dataset (download separately)
+*.pkl
+*.hdf5
+*.h5
+data/
+
+# training outputs
+runs/
+*.pt
+
+# archives
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
